@@ -1,0 +1,62 @@
+# Configuration for single GPU device 2 only
+# Example configuration for SAE Analysis Toolkit
+
+device:
+  device_ids: [2]  # Use GPU device 2 only
+  use_multi_gpu: false  # Single GPU setup
+  device_map: null
+  max_memory: null
+
+model:
+  model_name: "gemma-2-2b"  # Model alias or HuggingFace model name
+  model_path: null
+  use_chat_template: false  # Set to true for chat models
+  max_length: 512
+  batch_size: 16
+  torch_dtype: "float16"  # 'float16', 'bfloat16', 'float32'
+
+sae:
+  sae_repo_id: "google/gemma-scope-2b-pt-res"
+  sae_width: "16k"
+  layers: []  # Empty list means use all available layers
+
+data:
+  entity_types: ["player", "song", "city", "movie"]
+  min_correct_threshold: 3
+  test_split_ratio: 0.5
+  validation_split_ratio: 0.1
+  random_seed: 42
+
+analysis:
+  scoring_method: "absolute_difference"
+  min_activations: null
+  eps: 0.000001
+  top_k_features: 10
+
+steering:
+  max_new_tokens: 30
+  coeff_values:
+    known: 15
+    unknown: 20
+  pos_type: "entity_last"
+  n_samples: 100
+
+visualization:
+  figure_size: [10, 8]
+  dpi: 300
+  save_format: "png"
+  color_scheme:
+    known: "#82B366"
+    unknown: "#FF9999"
+    background: "grey"
+
+paths:
+  base_path: "."
+  data_path: "data"
+  input_path: "data/input"
+  prompts_path: "data/prompts"
+  responses_path: "data/responses"
+  classifications_path: "data/classifications"
+  sae_activations_path: "data/sae_activations"
+  results_path: "data/results"
+  plots_path: "data/results/plots"

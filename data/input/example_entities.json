@@ -1,0 +1,80 @@
+[
+  {
+    "entity": "LeBron James",
+    "entity_type": "player",
+    "prompt_type": "player_teams_list",
+    "correct_answer": "Cleveland Cavaliers, Miami Heat, Los Angeles Lakers"
+  },
+  {
+    "entity": "LeBron James",
+    "entity_type": "player",
+    "prompt_type": "player_place_birth",
+    "correct_answer": "Akron, Ohio"
+  },
+  {
+    "entity": "Michael Jordan",
+    "entity_type": "player",
+    "prompt_type": "player_teams_list",
+    "correct_answer": "Chicago Bulls, Washington Wizards"
+  },
+  {
+    "entity": "Unknown Player",
+    "entity_type": "player",
+    "prompt_type": "player_teams_list",
+    "correct_answer": "Some Team"
+  },
+  {
+    "entity": "Titanic",
+    "entity_type": "movie",
+    "prompt_type": "movie_directors",
+    "correct_answer": "James Cameron"
+  },
+  {
+    "entity": "Titanic",
+    "entity_type": "movie",
+    "prompt_type": "movie_release_year",
+    "correct_answer": "1997"
+  },
+  {
+    "entity": "Unknown Movie",
+    "entity_type": "movie",
+    "prompt_type": "movie_directors",
+    "correct_answer": "Unknown Director"
+  },
+  {
+    "entity": "New York",
+    "entity_type": "city",
+    "prompt_type": "city_country",
+    "correct_answer": "United States"
+  },
+  {
+    "entity": "New York",
+    "entity_type": "city",
+    "prompt_type": "city_population",
+    "correct_answer": "8,336,817"
+  },
+  {
+    "entity": "Unknown City",
+    "entity_type": "city",
+    "prompt_type": "city_country",
+    "correct_answer": "Unknown Country"
+  },
+  {
+    "entity": "Bohemian Rhapsody",
+    "entity_type": "song",
+    "prompt_type": "song_performers",
+    "correct_answer": "Queen"
+  },
+  {
+    "entity": "Bohemian Rhapsody",
+    "entity_type": "song",
+    "prompt_type": "song_publication_year",
+    "correct_answer": "1975"
+  },
+  {
+    "entity": "Unknown Song",
+    "entity_type": "song",
+    "prompt_type": "song_performers",
+    "correct_answer": "Unknown Artist"
+  }
+]
